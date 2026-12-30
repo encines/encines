@@ -41,11 +41,11 @@
 
 | Area / Área | Technologies / Tecnologías |
 | :--- | :--- |
-| **Languages** | `TypeScript` · `JavaScript` · `Python` · `Java` · `HTML` · `CSS` |
+| **Languages** | `TypeScript` · `JavaScript` · `C#` · `Python` · `Java` · `HTML` · `CSS` |
 | **Frontend** | `React` · `Next.js` · `Astro` · `Tailwind CSS` · `TanStack Query` · `Zustand` |
 | **Mobile** | `React Native` · `Expo` |
 | **Backend & Data** | `Supabase` · `PostgreSQL` · `Django` · `Node.js` · `Stripe` · `Zod` |
-| **Tools & Infra** | `Git` · `GitHub` · `Docker` · `pnpm` · `Vercel` · `Netlify` |
+| **Tools & Infra** | `Linux (Ubuntu VPS)` · `Docker` · `Git` · `GitHub` · `pnpm` · `Vercel` · `Netlify` |
 
 ---
 
