@@ -1,0 +1,55 @@
+<div align="center">
+
+# Carlos Encines
+
+**Systems Engineering Student · Full-Stack Web & Mobile Developer**  
+*Estudiante de Ingeniería en Sistemas · Desarrollador Web y Móvil Full-Stack*
+
+[![GitHub](https://img.shields.io/badge/GitHub-@encines-181717?style=flat-square&logo=github)](https://github.com/encines)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](#tech-stack--tecnologías)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](#tech-stack--tecnologías)
+[![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)](#tech-stack--tecnologías)
+[![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)](#tech-stack--tecnologías)
+
+</div>
+
+---
+
+### About / Acerca de mí
+
+- 🇬🇧 **EN:** Systems Engineering student focused on building fast, clean, and practical web and mobile applications—from modern SaaS products and landing pages to cross-platform mobile apps.
+- 🇲🇽 **ES:** Estudiante de Ingeniería en Sistemas enfocado en construir aplicaciones web y móviles rápidas, limpias y prácticas, desde productos SaaS y sitios comerciales hasta apps multiplataforma.
+
+---
+
+### Featured Projects / Proyectos Destacados
+
+| Project / Proyecto | Description / Descripción | Stack | Links |
+| :--- | :--- | :--- | :---: |
+| **[Fiate](https://github.com/encines/Fiate)** | Web app built with Next.js, Supabase, Stripe, and Gemini AI.<br>*Aplicación web con Next.js, Supabase, Stripe y Gemini AI.* | `Next.js` `TypeScript` `Supabase` `Stripe` `Tailwind` | [Live](https://fiate.vercel.app) |
+| **[medispace-mobile](https://github.com/encines/medispace-mobile)** | Cross-platform mobile app for medical appointments and patient records.<br>*App móvil para gestión de citas y registros médicos.* | `React Native` `Expo` `TypeScript` `Supabase` | [Repo](https://github.com/encines/medispace-mobile) |
+| **[SamBurgers-Menu](https://github.com/encines/SamBurgers-Menu)** | Production web menu and CMS-backed storefront for a local business.<br>*Menú web en producción con CMS integrado para negocio real.* | `Astro` `React` `Tailwind` `Keystatic` | [Repo](https://github.com/encines/SamBurgers-Menu) |
+| **[diversiones-anadela](https://github.com/encines/diversiones-anadela)** | Modern commercial website built for speed and clean presentation.<br>*Sitio web comercial enfocado en velocidad y diseño limpio.* | `Astro` `Tailwind CSS` | [Live](https://diversiones-anadela.vercel.app) |
+| **[YT-TelegramBOT](https://github.com/encines/YT-TelegramBOT)** | Telegram bot to download songs and playlists from YouTube.<br>*Bot de Telegram para descargar canciones y playlists de YouTube.* | `Python` `Telegram API` | [Repo](https://github.com/encines/YT-TelegramBOT) |
+
+---
+
+### Tech Stack / Tecnologías
+
+| Area / Área | Technologies / Tecnologías |
+| :--- | :--- |
+| **Languages** | `TypeScript` · `JavaScript` · `Python` · `Java` · `HTML` · `CSS` |
+| **Frontend** | `React` · `Next.js` · `Astro` · `Tailwind CSS` |
+| **Mobile** | `React Native` · `Expo` |
+| **Backend & Data** | `Supabase` · `Django` · `Node.js` · `Stripe` · `Zod` |
+| **Tools & Workflow** | `Git` · `GitHub` · `pnpm` · `Vercel` · `Netlify` |
+
+---
+
+### GitHub Activity / Actividad
+
+<div align="center">
+
+[![Carlos Encines's GitHub Stats](https://streak-stats.demolab.com?user=encines&theme=transparent&hide_border=true&ring=3178C6&fire=3178C6&currStreakLabel=3178C6&sideLabels=6E7681&dates=6E7681&currStreakNum=8B949E&sideNums=8B949E)](https://github.com/encines)
+
+</div>
